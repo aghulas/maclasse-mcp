@@ -32,14 +32,11 @@ mcp = MCPServer(
     name="maclasse",
     title="maclasse.photo (espace école, non officiel)",
     instructions=(
-        "Accès à l'espace établissement ecole.maclasse.photo (photos scolaires de l'École Sainte-Marie) "
-        "par le compte du secrétariat, via les pages HTML du site (pas d'API officielle). Lecture libre. "
-        "Les images du site sont filigranées : seuls les exports (vignettes ZIP, trombinoscopes PDF) sont "
-        "exploitables, et ils sont enregistrés localement sans être renvoyés. Toute écriture (import de noms, "
-        "association d'un nom à une photo, retrait) passe par un outil *_prepare_* qui renvoie un aperçu et un "
-        "jeton : montrer l'aperçu à l'utilisateur et n'appeler maclasse_write_confirm qu'après son accord "
-        "explicite. Les codes d'accès des élèves sont destinés aux familles : ne pas les recopier inutilement. "
-        "Procédure complète : skill « maclasse-photos-eleves »."
+        "Espace établissement ecole.maclasse.photo (photos scolaires de l'école), par le compte du secrétariat. "
+        "Lecture libre ; images filigranées, seuls les exports (vignettes ZIP, trombinoscopes PDF) sont "
+        "exploitables. Écriture en deux temps : un outil *_prepare_* rend un aperçu et un jeton ; n'appeler "
+        "maclasse_write_confirm qu'après l'accord explicite de l'utilisateur. Les codes d'accès des élèves sont "
+        "destinés aux familles : ne pas les recopier inutilement. Procédure : skill « maclasse-photos-eleves »."
     ),
 )
 
